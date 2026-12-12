@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/robotics-workshop.svg" width="100%" alt="Animated robotics workshop" />
+<img src=".assets/Animated Neon Workshop Loop.gif" width="100%" alt="Animated robotics workshop" />
 
 <br />
 
