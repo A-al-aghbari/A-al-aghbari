@@ -1,69 +1,19 @@
 <div align="center">
 
-<img src="./assets/robotics-workshop.svg" alt="Animated robotics workshop: 3D printer, oscilloscope, and blinking robot" width="100%" />
+<img src="./assets/robotics-workshop.svg" width="100%" alt="Animated robotics workshop" />
 
-# Hi, I'm Abdulrahman Alaghbari 👋
+<br />
 
-### Robotics • Embedded Systems • Electronics • 3D Design
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=58C8E8&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Abdulrahman+Alaghbari;Robotics+%7C+Embedded+Systems;Electronics+%7C+3D+Design" alt="Animated typing introduction" />
 
-*Building, programming, and prototyping ideas into working systems.*
+### 🛠️ Skills & Tools
 
-[![Profile Views](https://komarev.com/ghpvc/?username=A-al-aghbari&color=00bcd4&style=flat-square)](https://github.com/A-al-aghbari)
-[![GitHub followers](https://img.shields.io/github/followers/A-al-aghbari?style=flat-square&color=8b5cf6)](https://github.com/A-al-aghbari?tab=followers)
+<img src="https://skillicons.dev/icons?i=cpp,python,arduino,matlab,linux,git,github,raspberrypi,vscode&theme=dark" alt="C++, Python, Arduino, MATLAB, Linux, Git, GitHub, Raspberry Pi, VS Code" />
 
-</div>
+<br /><br />
 
----
-
-## 👨‍💻 About Me
-
-I'm interested in **robotics, embedded systems, electronics, control systems, and mechanical design**. I enjoy combining hardware and software, from sensor-based robots and microcontrollers to CAD models and 3D-printed prototypes.
-
-- 🤖 Exploring autonomous robots, sensors, and control logic
-- ⚡ Building electronics and embedded-system projects
-- 🖨️ Designing mechanical parts for prototyping and 3D printing
-- 💻 Practicing programming, algorithms, and machine learning
-
-## 🛠️ Technologies & Tools
-
-<div align="center">
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![SOLIDWORKS](https://img.shields.io/badge/SOLIDWORKS-DA291C?style=for-the-badge)
-
-</div>
-
-## 🚀 Public Projects
-
-| Project | Focus |
-| --- | --- |
-| [**Pac-Man Game**](https://github.com/A-al-aghbari/pacman_game) | Programming and game development |
-| [**KNN Machine Learning Assignment**](https://github.com/A-al-aghbari/ml-knn-assignment) | Machine learning and classification |
-
-*More electronics, robotics, and CAD projects to come.*
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=A-al-aghbari&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" height="160" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=A-al-aghbari&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" height="160" />
-
-<img src="https://streak-stats.demolab.com?user=A-al-aghbari&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
-</div>
-
----
-
-<div align="center">
-
-### ⚙️ From idea → design → code → prototype
-
-**Thanks for visiting!** 🌌
+<img src="https://img.shields.io/badge/SOLIDWORKS-DA291C?style=for-the-badge" alt="SOLIDWORKS" />
+<img src="https://img.shields.io/badge/ESP32-00878F?style=for-the-badge" alt="ESP32" />
+<img src="https://img.shields.io/badge/3D%20Printing-7C3AED?style=for-the-badge" alt="3D Printing" />
 
 </div>
