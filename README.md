@@ -13,7 +13,7 @@
 <br /><br />
 
 <img src="https://img.shields.io/badge/SOLIDWORKS-DA291C?style=for-the-badge" alt="SOLIDWORKS" />
-<img src="https://img.shields.io/badge/ESP32-00878F?style=for-the-badge" alt="ESP32" />
+
 <img src="https://img.shields.io/badge/3D%20Printing-7C3AED?style=for-the-badge" alt="3D Printing" />
 
 </div>
