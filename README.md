@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/Animated%20Neon%20Workshop%20Loop.gif" width="100%" alt="Animated robotics workshop" />
+<img src="./assets/Cyber%20Workshop%203D%20Printing%20Loop.gif" width="100%" alt="Animated robotics workshop" />
 
 <br />
 
